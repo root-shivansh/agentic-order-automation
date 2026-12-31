@@ -1,0 +1,5 @@
+[
+  {"question": "When will my appointment be booked for the shipment?", "answer": "Appointments are booked after the courier gives an estimated delivery date; the document folder is shared on the PO thread."},
+  {"question": "Can you share the invoice and e-way bill?", "answer": "Invoice and e-way bill are saved in the order's document folder, linked in the reply on the PO thread."},
+  {"question": "Some items were short in the GRN", "answer": "Please share the GRN and unboxing video; the team reviews and raises a credit note if the shortage is confirmed."}
+]

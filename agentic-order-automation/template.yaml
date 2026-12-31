@@ -1,0 +1,39 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Agentic order automation (demo) - scheduled Lambda on Amazon Bedrock
+
+Parameters:
+  ModelId:
+    Type: String
+    Default: anthropic.claude-sonnet-4-5-20250929-v1:0
+
+Resources:
+  AlertTopic:
+    Type: AWS::SNS::Topic
+
+  OrderAgentFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: lambda_handler.handler
+      Runtime: python3.12
+      Timeout: 120
+      MemorySize: 512
+      Environment:
+        Variables:
+          ORDER_AGENT_LLM: bedrock
+          BEDROCK_MODEL_ID: !Ref ModelId
+          ALERT_SNS_TOPIC_ARN: !Ref AlertTopic
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: [bedrock:InvokeModel, bedrock:Converse]
+              Resource: "*"
+        - SNSPublishMessagePolicy:
+            TopicName: !GetAtt AlertTopic.TopicName
+      Events:
+        EveryTwoMinutes:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: rate(2 minutes)
+            Input: '{"emails": []}'

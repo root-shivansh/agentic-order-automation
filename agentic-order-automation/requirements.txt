@@ -1,0 +1,4 @@
+# Runtime: only needed for ORDER_AGENT_LLM=bedrock or SNS alerts
+boto3>=1.34
+# Tests
+pytest>=8

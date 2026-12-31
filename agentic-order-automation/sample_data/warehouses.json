@@ -1,0 +1,8 @@
+{
+  "WH-DEL": {"city": "Delhi", "distance_km": {"Delhi": 15, "Gurugram": 35, "Mumbai": 1400, "Bengaluru": 2150},
+             "stock": {"SKU-101": 120, "SKU-102": 0, "SKU-103": 60}},
+  "WH-MUM": {"city": "Mumbai", "distance_km": {"Delhi": 1400, "Gurugram": 1390, "Mumbai": 20, "Bengaluru": 980},
+             "stock": {"SKU-101": 300, "SKU-102": 80, "SKU-103": 0}},
+  "WH-BLR": {"city": "Bengaluru", "distance_km": {"Delhi": 2150, "Gurugram": 2140, "Mumbai": 980, "Bengaluru": 12},
+             "stock": {"SKU-101": 50, "SKU-102": 40, "SKU-103": 25}}
+}

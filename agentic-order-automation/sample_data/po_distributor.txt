@@ -1,0 +1,8 @@
+Subject: Order for January
+PO Number: PO-DST-3302
+Buyer: Sunrise Distributors
+Buyer Type: distributor
+Ship To: Bengaluru
+
+SKU-101 x 30 @ 240
+SKU-102 x 30 @ 390

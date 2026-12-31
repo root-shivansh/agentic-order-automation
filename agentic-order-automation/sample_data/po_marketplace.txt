@@ -1,0 +1,9 @@
+Subject: New Purchase Order
+PO Number: PO-MKT-7781
+Buyer: QuickMart
+Buyer Type: marketplace
+Ship To: Gurugram
+
+SKU-101 x 40 @ 250
+SKU-102 x 10 @ 400
+SKU-103 x 20 @ 180
